@@ -50,6 +50,7 @@ jobs:
         with:
           name: static
           path: static
+          retention-days: 7
 
   test:
     name: Rust checks
@@ -125,6 +126,7 @@ jobs:
         with:
           name: ${{ matrix.name }}
           path: dist/${{ matrix.name }}
+          retention-days: 7
 
   release:
     name: Release
